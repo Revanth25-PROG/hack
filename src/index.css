@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-eco-primary: #15803D;
+  --color-eco-secondary: #16A34A;
+  --color-eco-accent: #84CC16;
+  --color-eco-forest: #0F241C;
+  --color-eco-forest-light: #163327;
+  --color-eco-bg: #F8FAFC;
+  --color-eco-surface: #FFFFFF;
+  --color-eco-text: #172B24;
+  --color-eco-muted: #64748B;
+  --color-eco-border: #E2E8F0;
+  --font-sans: "Inter", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8FAFC;
+    color: #172B24;
+    overflow-x: hidden;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #CBD5E1 transparent;
+  }
+}
+
+.eco-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px 0 rgb(15 36 28 / 0.04);
+}
+
+.eco-card-hover {
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.eco-card-hover:hover {
+  border-color: #BBF7D0;
+  box-shadow: 0 8px 24px -12px rgb(21 128 61 / 0.16);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 220ms ease-out both;
+}
